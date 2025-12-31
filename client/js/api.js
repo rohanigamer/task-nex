@@ -1,9 +1,9 @@
 // API Service
 // For production, use your backend URL (e.g., Render, Railway, etc.)
 // For local development, use: 'http://localhost:3000/api'
-const API_BASE_URL = process.env.API_URL || window.location.origin.includes('web.app') || window.location.origin.includes('firebaseapp')
-  ? 'https://task-nex-production.up.railway.app/api'  // Railway backend URL
-  : window.location.origin + '/api';
+const API_BASE_URL = (window.location.origin.includes('web.app') || window.location.origin.includes('firebaseapp'))
+  ? 'https://task-nex-production.up.railway.app/api'  // Railway backend URL (production)
+  : 'http://localhost:3000/api';  // Local development
 
 class ApiService {
     constructor() {
