@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server/index.js",
     "dev": "nodemon server/index.js",
-    "build": "webpack --mode production",
+    "build": "echo 'No build step needed for backend' && exit 0",
     "test": "jest",
     "migrate": "node server/database/migrate.js",
     "seed": "node server/database/seed.js"
